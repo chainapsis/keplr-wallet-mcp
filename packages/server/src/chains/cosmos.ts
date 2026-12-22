@@ -1314,12 +1314,12 @@ export const BUILTIN_CHAINS: Record<string, ChainInfo> = {
     features: ["cosmwasm"],
   },
   "xion-mainnet-1": {
-    rpc: "https://xion-rpc.polkachu.com",
-    rest: "https://xion-api.polkachu.com",
+    rpc: "https://verona-rpc.polkachu.com",
+    rest: "https://verona-api.polkachu.com",
     chainId: "xion-mainnet-1",
-    chainName: "XION",
+    chainName: "Verona",
     stakeCurrency: {
-      coinDenom: "XION",
+      coinDenom: "VERONA",
       coinMinimalDenom: "uxion",
       coinDecimals: 6,
       coinGeckoId: "xion-2",
@@ -1328,7 +1328,7 @@ export const BUILTIN_CHAINS: Record<string, ChainInfo> = {
     bech32Config: Bech32Address.defaultBech32Config("xion"),
     currencies: [
       {
-        coinDenom: "XION",
+        coinDenom: "VERONA",
         coinMinimalDenom: "uxion",
         coinDecimals: 6,
         coinGeckoId: "xion-2",
@@ -1336,7 +1336,7 @@ export const BUILTIN_CHAINS: Record<string, ChainInfo> = {
     ],
     feeCurrencies: [
       {
-        coinDenom: "XION",
+        coinDenom: "VERONA",
         coinMinimalDenom: "uxion",
         coinDecimals: 6,
         coinGeckoId: "xion-2",

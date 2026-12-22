@@ -340,6 +340,7 @@ describe("DENOM_TO_COINGECKO", () => {
   it("should include major Cosmos tokens", () => {
     expect(DENOM_TO_COINGECKO.ATOM).toBe("cosmos");
     expect(DENOM_TO_COINGECKO.OSMO).toBe("osmosis");
+    expect(DENOM_TO_COINGECKO.VERONA).toBe("xion-2");
     expect(DENOM_TO_COINGECKO.INJ).toBe("injective-protocol");
   });
 
