@@ -264,6 +264,7 @@ export const DENOM_TO_COINGECKO: Record<string, string> = {
   SEDA: "seda-2",
   SOMM: "sommelier",
   UX: "umee",
+  VERONA: "xion-2",
   XION: "xion-2",
   XPLA: "xpla",
   XPRT: "persistence",
